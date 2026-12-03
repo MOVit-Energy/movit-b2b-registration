@@ -4,7 +4,7 @@ import { trackEvent } from './klaviyo'
 const ORDER_LOOKBACK_DAYS = Number(process.env.ORDER_LOOKBACK_DAYS || 30)
 const FOLLOWUP_DELAY_HOURS = Number(process.env.FOLLOWUP_DELAY_HOURS || 24)
 const MAX_PRODUCTS = 5
-const MAX_ARTICLES = 3
+const MAX_ARTICLES = 1
 const SHOP_URL = (process.env.SHOP_URL || '').replace(/\/+$/, '')
 const KLAVIYO_METRIC = 'Order Product Followup'
 // Tag na objednávce vedle followup_email_sent_at metafieldu — Shopify order
